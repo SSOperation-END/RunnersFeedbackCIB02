@@ -1,7 +1,7 @@
 window.APP_CONFIG = {
   ENV: 'pilot',
   REPO: 'RunnersFeedbackCIB02',
-  API_URL: 'PASTE_NEW_PILOT_APPS_SCRIPT_EXEC_URL_HERE',
+  API_URL: 'https://script.google.com/macros/s/AKfycbwQg2RJBBs3ESYYP4iRpGko-SUo4Gzx5OAY8ZPYlk9kH41toeX3lCUEqdGVcgan81gPRw/exec',
   TRANSFER_STATUS: 'محول',
   SHIFTS: ['صباحي', 'مسائي'],
   STATUSES: ['وقع', 'غير موجود', 'لا يرد'],
